@@ -19,9 +19,9 @@
                 <div class="dropdown-container"> 
                     <a href="" class="dropdown-button">Categories</a>
                     <div class="dropdown">
-                        <a href="#">Afrobeat</a>
-                        <a href="#">Highlife</a>
-                        <a href="#">Gospel</a>
+                        <a href="../afrobeat/index.html">Afrobeat</a>
+                        <a href="../highlife/index.html">Highlife</a>
+                        <a href="../gospel/index.html">Gospel</a>
                         <a href="#">Fuji</a>   
                     </div>
                 </div>
@@ -31,12 +31,86 @@
             </ul>
         </nav>
     </div>
-    <!-- <h1>Afrobeat</h1> -->
-    <div class="container">
-        <div class="music-container">
-            <p>This country nawa</p>
-            <audio src="../../assets/free-audio.mp3" controls></audio>
-        </div>
-    </div>
+                <h1>AFROBEAT</h1>
+            <div class="container">
+                <div class="music-container">
+                    <img src="../../assets/afrobeats/Asake-Work-Of-Art-AlbumArtwork1.jpg" width="50%" alt=""> 
+                    <audio src="../../assets/afrobeats/Asake-Lonely-At-The-Top-(TrendyBeatz.com).mp3" controls></audio> 
+                    <span>Asake- Lonely At The Top</span>
+                </div> 
+
+                <div class="music-container">
+                    <img src="../../assets/afrobeats/Ayra-Starr-Rush-Artwork.jpg" width="50%" alt=""> 
+                    <audio src="../../assets/afrobeats/Ayra-Starr-Rush-(TrendyBeatz.com).mp3" controls></audio> 
+                    <span>Ayra Starr - Rush</span>
+                </div>
+
+                <div class="music-container">
+                    <img src="../../assets/afrobeats/Burna-Boy-Last-Last-Artwork.jpg" width="50%" alt=""> 
+                    <audio src="../../assets/afrobeats/Burna-Boy-Last-Last--[TrendyBeatz.com].mp3" controls></audio> 
+                    <span>Burna Boy- Last Last</span>
+                </div>
+
+                <div class="music-container">
+                    <img src="../../assets/afrobeats/Davido-the-good-time-album-cover.jpg" width="50%" alt=""> 
+                    <audio src="../../assets/afrobeats/Davido-Fall-[TrendyBeatz.com].mp3" controls></audio> 
+                    <span>Davido- Fall</span>
+                </div>
+
+                <div class="music-container">
+                    <img src="../../assets/afrobeats/Dj-Yo!-Love-Nwantiti-Remix-Artwork.jpg" width="50%" alt=""> 
+                    <audio src="../../assets/afrobeats/Dj-Yo!-Love-Nwantiti-Ft-CKay-And-AX'EL-Remix-(TrendyBeatz.com).mp3" controls></audio> 
+                    <span>Dj-Yo!-Love Nwantiti</span>
+                </div>
+
+                <div class="music-container">
+                    <img src="../../assets/afrobeats/Fela-Kuti-Zombie-AlbumArt.jpg" width="50%" alt=""> 
+                    <audio src="../../assets/afrobeats/Fela-Kuti-Zombie-[TrendyBeatz.com].mp3" controls></audio> 
+                    <span>Fela Kuti- Zombie</span>
+                </div>
+
+                <div class="music-container">
+                    <img src="../../assets/afrobeats/Fireboy-DML-Peru-Peru-Artwork.jpg" width="50%" alt=""> 
+                    <audio src="../../assets/afrobeats/Fireboy-DML-Peru-Peru-(TrendyBeatz.com).mp3" controls></audio> 
+                    <span>Fireboy DML- Peru Peru</span>
+                </div>
+
+                <div class="music-container">
+                    <img src="../../assets/afrobeats/Omah-Lay-Boy-Alone-AlbumArtwork1.jpg" width="50%" alt=""> 
+                    <audio src="../../assets/afrobeats/Omah-Lay-Soso-1-(TrendyBeatz.com).mp3" controls></audio> 
+                    <span>Omah Lay- Boy Alone</span>
+                </div>
+
+                <div class="music-container">
+                    <img src="../../assets/afrobeats/Rema-Calm-Down-Artwork.jpg" width="50%" alt=""> 
+                    <audio src="../../assets/afrobeats/Rema-Calm-Down-(TrendyBeatz.com).mp3" controls></audio> 
+                    <span>Rema- Calm Down</span>
+                </div>
+
+                <div class="music-container">
+                    <img src="../../assets/afrobeats/Wizkid-Essence-New-Song-Ft-Justin-Bieber-And-Tems-Art.jpg" width="50%" alt=""> 
+                    <audio src="../../assets/afrobeats/Wizkid-Essence-Remix-New-Song-Ft-Justin-Bieber-And-Tems-(TrendyBeatz.com).mp3" controls></audio> 
+                    <span>Wizkid- Essence</span>
+                </div>
+            </div>
+
+            <footer>
+                All rights reserved &copy; 2026 Flip2Music
+            </footer>
+
+            <script>
+                const timeElement = document.getElementById('time');
+                function updateTime() {
+                    const now = new Date();
+                    const hours = String(now.getHours()).padStart(2, '0');
+                    const minutes = String(now.getMinutes()).padStart(2, '0');
+                    const seconds = String(now.getSeconds()).padStart(2, '0');
+                    timeElement.textContent = `${hours}:${minutes}:${seconds}`;
+                }
+                updateTime();
+                setInterval(updateTime, 1000);
+
+                
+            </script>
 </body>
 </html>
